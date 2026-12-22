@@ -6,30 +6,29 @@ A static site: HTML, CSS and a little vanilla JavaScript. No build step, no depe
 
 - `index.html`: all content.
 - `assets/css/styles.css`: design tokens at the top, then layout.
-- `assets/js/main.js`: theme toggle, mobile menu and the hero graph.
+- `assets/js/main.js`: theme toggle and the sample review in the hero.
 - `assets/favicon.svg`: the ZF monogram.
 
 ## Editing
 
 The profile text is complete. The page's address (`https://zahrafarsijani.github.io/website/`) is set in the `<head>` of `index.html`: the canonical link, `og:url` and the `url` in the JSON-LD block. Change all three if the site moves to another domain.
 
-- **Hero:** the `.role`, `.lead` and `.sub` paragraphs.
-- **About:** two paragraphs in `.prose`, four items in the `.focus` list (term in `h3.focus__term`, one line below), and the rows in `.glance`.
-- **Experience:** copy a whole `<li class="entry">` block. It holds a date, an `h3.entry__title`, an `entry__meta` line (organisation and place) and an optional `<p>` description or `<ul>` of bullets. Add `entry--current` to highlight the date of the current role. Education uses the same block with an `h4` title.
-- **Selected work:** copy an `<article class="card">` block.
+- **Hero:** the `.role`, `.intro` and `.sub` paragraphs.
+- **Review figure:** the clauses live in `.review__clauses`. Each `li.clause` has a `data-verdict` of `match`, `deviation` or `risk`. If you change the clauses, update the `.review__summary` sentence by hand.
+- **About:** four paragraphs in `.prose`.
+- **Experience, Selected work and Recognition:** copy a whole `<li class="entry">` block. It holds a date, an `h3.entry__title` (or `p.entry__text` in Recognition), an optional `entry__meta` line and optional `<p>` descriptions. Add `entry--current` to highlight the date of the current role. Education uses the same block with an `h4` title.
 - **Research:** the `<article class="pub">` block.
-- **Recognition:** copy an `<li class="entry">`. The right side is `.entry__main` with a `p.entry__text` title and a `p.entry__meta` issuer line.
-- **Colours:** change the tokens in the `:root` blocks at the top of `styles.css`.
+- **Colours:** change the tokens in the `:root` blocks at the top of `styles.css`. `--ok`, `--warn` and `--risk` are used only by the review figure.
 
 ## Adding a headshot
 
-Save the photo as `assets/img/portrait.jpg` (square, at least 192 by 192 pixels). In the About section, replace the `<div class="monogram">` tile with:
+Save a square photo as `assets/img/portrait.jpg` (at least 240 by 240 pixels). Then add this as the first child of `.about` in the About section:
 
 ```html
-<img class="monogram" src="assets/img/portrait.jpg" alt="Portrait of Zahra Farsijani" width="96" height="96">
+<img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Zahra Farsijani" width="120" height="120">
 ```
 
-Add `object-fit: cover;` to the `.monogram` rule if the photo is not square.
+The CSS is already in place: the photo sits beside the text from 640px wide and above it on narrow screens. With no photo, the text takes the full width.
 
 ## Preview locally
 

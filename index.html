@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zahra Farsijani</title>
 <meta name="description" content="Zahra Farsijani is Assistant Vice President, AI at Benefit Street Partners in London, building LLM and generative AI systems for finance. Previously Senior Data Scientist at Accenture. MSc, EPFL.">
-<meta name="theme-color" content="#0A0F1A">
+<meta name="theme-color" content="#111111">
 <meta property="og:title" content="Zahra Farsijani">
 <meta property="og:description" content="Zahra Farsijani is Assistant Vice President, AI at Benefit Street Partners in London, building LLM and generative AI systems for finance. Previously Senior Data Scientist at Accenture. MSc, EPFL.">
 <meta property="og:type" content="profile">
@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
 <script>
 (function () {
   var root = document.documentElement;
@@ -25,7 +25,7 @@
     if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
   } catch (e) {}
   var m = document.querySelector('meta[name="theme-color"]');
-  if (m && root.getAttribute("data-theme") === "light") { m.setAttribute("content", "#F5F7FA"); }
+  if (m && root.getAttribute("data-theme") === "light") { m.setAttribute("content", "#FFFFFF"); }
 })();
 </script>
 <link rel="stylesheet" href="assets/css/styles.css">
@@ -57,7 +57,7 @@
   <nav class="nav container" aria-label="Primary">
     <a class="nav__brand" href="#top">Zahra Farsijani</a>
     <div class="nav__right">
-      <ul class="nav__links" id="nav-links">
+      <ul class="nav__links">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#work">Work</a></li>
@@ -65,13 +65,7 @@
         <li><a href="#recognition">Recognition</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light theme">
-        <svg class="icon icon--sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
-        <svg class="icon icon--moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
-      </button>
-      <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-        <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
-      </button>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme">Light</button>
     </div>
   </nav>
 </header>
@@ -79,25 +73,50 @@
 <main id="main">
   <section class="hero container" id="top" aria-labelledby="hero-title">
     <div class="hero__text">
-      <p class="mono eyebrow">London, United Kingdom</p>
-      <h1 id="hero-title">Zahra Farsijani</h1>
-      <p class="mono role">Assistant Vice President, AI · Benefit Street Partners</p>
-      <p class="lead">I help large organisations turn AI from hype into practical, measurable value.</p>
-      <p class="sub">Senior AI engineer working on LLMs and generative AI in finance. Previously Senior Data Scientist at Accenture, with an MSc from EPFL.</p>
-      <div class="btn-row">
-        <a class="btn btn--primary" href="https://www.linkedin.com/in/zahra-farsijani/" rel="noopener">
-          <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg>
-          Connect on LinkedIn
-        </a>
-        <a class="btn btn--secondary" href="https://github.com/zahrafarsijani" rel="noopener">
-          <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"></path></svg>
-          GitHub
-        </a>
+      <div class="hero__name">
+        <h1 id="hero-title">Zahra Farsijani</h1>
+        <p class="role">Assistant Vice President, AI at Benefit Street Partners, London</p>
+      </div>
+      <div class="hero__intro">
+        <p class="intro">I build LLM and generative AI systems for the investment business. Most of the work is getting AI out of the demo and into daily use.</p>
+        <p class="sub">Before this I spent four and a half years at Accenture as a data scientist. I trained as an electrical engineer at UCL, ETH Zürich and EPFL.</p>
+        <p class="links">
+          <a href="https://www.linkedin.com/in/zahra-farsijani/" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/zahrafarsijani" rel="noopener">GitHub</a>
+        </p>
       </div>
     </div>
-    <figure class="hero__figure">
-      <canvas id="graph-canvas" class="graph-canvas" role="img" aria-label="Animated graph of connected nodes. Each node glows more or less brightly as a signal is smoothed across the graph, illustrating white noise filtered on a graph."></canvas>
-      <figcaption class="mono caption">Fig. 1&nbsp; White noise, filtered on a graph: the model behind FiGLearn (ICASSP 2021).</figcaption>
+    <figure class="review" id="review">
+      <div class="review__sheet">
+        <p class="review__title">Mutual non-disclosure agreement <span class="review__sample">sample</span></p>
+        <ol class="review__clauses">
+          <li class="clause" data-verdict="match">
+            <p class="clause__text"><span class="clause__num">1</span> <strong>Confidential information.</strong> Any non-public information either party shares in connection with the Purpose.</p>
+            <p class="clause__note"><span class="clause__verdict">Matches</span> In line with the playbook.</p>
+          </li>
+          <li class="clause" data-verdict="deviation">
+            <p class="clause__text"><span class="clause__num">2</span> <strong>Term.</strong> The obligations in this agreement last for <span class="clause__hit">five years</span> from the date of signing.</p>
+            <p class="clause__note"><span class="clause__verdict">Deviation</span> The playbook position is two years. This draft asks for five.</p>
+          </li>
+          <li class="clause" data-verdict="risk">
+            <p class="clause__text"><span class="clause__num">3</span> <strong>Permitted disclosure.</strong> The recipient may share the information <span class="clause__hit">only with its employees</span>.</p>
+            <p class="clause__note"><span class="clause__verdict">Risk</span> No allowance for professional advisers, or for disclosure required by law.</p>
+          </li>
+          <li class="clause" data-verdict="match">
+            <p class="clause__text"><span class="clause__num">4</span> <strong>Return of information.</strong> On request, the recipient returns or destroys all copies within 30 days.</p>
+            <p class="clause__note"><span class="clause__verdict">Matches</span> In line with the playbook.</p>
+          </li>
+          <li class="clause" data-verdict="deviation">
+            <p class="clause__text"><span class="clause__num">5</span> <strong>Governing law.</strong> This agreement is governed by the laws of the <span class="clause__hit">State of New York</span>.</p>
+            <p class="clause__note"><span class="clause__verdict">Deviation</span> The playbook position is England and Wales.</p>
+          </li>
+        </ol>
+        <div class="review__foot">
+          <p class="review__summary">5 clauses checked. 2 match the playbook, 2 depart from it, 1 needs a closer look.</p>
+          <button type="button" class="review__replay" hidden>Run again</button>
+        </div>
+      </div>
+      <figcaption class="caption">What my <a href="#work">NDA Review Copilot</a> does, in miniature: it reads an NDA clause by clause and flags wording that departs from a playbook. The agreement and the playbook here are made up for the example.</figcaption>
     </figure>
   </section>
 
@@ -105,27 +124,14 @@
     <div class="section__head"><h2 id="about-title">About</h2></div>
     <div class="section__body">
       <div class="about">
-        <!-- To use a photo: save it as assets/img/portrait.jpg and replace this tile with <img src="assets/img/portrait.jpg" alt="Portrait of Zahra Farsijani" width="96" height="96"> -->
-        <div class="monogram" aria-hidden="true">ZF</div>
+        <!-- To add a photo: save a square image as assets/img/portrait.jpg and add <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Zahra Farsijani" width="120" height="120"> as the first child of this .about block (see README.md). -->
         <div class="prose">
-          <p>With a background in machine learning, AI engineering and software development, I combine deep technical expertise with hands-on consulting experience. My work spans industries and domains, helping enterprises adapt AI and GenAI to transform customer experience, optimise operations and drive strategic decision-making.</p>
-          <p>Through my consulting work, I’ve seen first-hand how enterprises approach AI adoption: the opportunities, the mistakes, and the lessons that aren’t obvious from reading research papers or watching demos. I focus on bridging the gap between AI’s technical potential and the messy realities of business adoption.</p>
+          <p>I started in electrical engineering and research, moved into software, and have spent the past five years building machine learning and AI systems for large companies. At Accenture I worked as a consultant across several industries, on customer service, operations and how people make decisions with data.</p>
+          <p>Consulting taught me how large organisations actually adopt AI, mistakes included, and much of it isn’t in research papers or demos. What interests me most is the distance between what a model can do and what a business can use.</p>
+          <p>Right now that means LLMs and generative AI, and getting them from experiment into production. I’ve also helped companies decide which AI projects fit their priorities, used AI to improve customer service and retention, and worked on predictive models and process automation.</p>
+          <p>I speak English, Persian, French and German.</p>
         </div>
       </div>
-      <h3 class="subhead subhead--focus mono">Current focus</h3>
-      <ul class="focus">
-        <li><h3 class="focus__term">LLMs and generative AI</h3><p>From experimentation to production systems.</p></li>
-        <li><h3 class="focus__term">Enterprise AI strategy</h3><p>Aligning AI initiatives with business priorities.</p></li>
-        <li><h3 class="focus__term">Customer experience transformation</h3><p>Using AI to improve engagement, retention and service quality.</p></li>
-        <li><h3 class="focus__term">Operational AI</h3><p>Predictive insights, process automation and decision intelligence.</p></li>
-      </ul>
-      <dl class="glance">
-        <div class="glance__row"><dt class="mono">Based in</dt><dd>London, United Kingdom</dd></div>
-        <div class="glance__row"><dt class="mono">Now</dt><dd>Assistant Vice President, AI at Benefit Street Partners</dd></div>
-        <div class="glance__row"><dt class="mono">Previously</dt><dd>Senior Data Scientist, Accenture</dd></div>
-        <div class="glance__row"><dt class="mono">Education</dt><dd>MSc, EPFL · BEng (Hons), UCL</dd></div>
-        <div class="glance__row"><dt class="mono">Languages</dt><dd>English, Persian, French, German</dd></div>
-      </dl>
     </div>
   </section>
 
@@ -134,88 +140,88 @@
     <div class="section__body">
       <ol class="entries">
         <li class="entry entry--current">
-          <p class="mono entry__date">Jan 2026 – Present</p>
+          <p class="entry__date">Jan 2026 – Present</p>
           <div class="entry__main">
             <h3 class="entry__title">Assistant Vice President, AI</h3>
             <p class="entry__meta">Benefit Street Partners · London, United Kingdom</p>
-            <p>Applied AI systems for the investment business: building models and tools that support decision-making and operational efficiency.</p>
+            <p>I build AI models and tools for the investment business, to support decisions and day-to-day operations.</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">May 2023 – Jan 2026</p>
+          <p class="entry__date">May 2023 – Jan 2026</p>
           <div class="entry__main">
             <h3 class="entry__title">Senior Data Scientist</h3>
             <p class="entry__meta">Accenture · London, United Kingdom</p>
-            <p>Led and delivered end-to-end data and AI workstreams for clients, including machine learning and data science use cases with the Virgin Media O2 data science team.</p>
+            <p>I led data and AI workstreams for clients from start to finish, including machine learning projects with Virgin Media O2’s data science team.</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Jul 2021 – May 2023</p>
+          <p class="entry__date">Jul 2021 – May 2023</p>
           <div class="entry__main">
             <h3 class="entry__title">Data Scientist</h3>
             <p class="entry__meta">Accenture Data &amp; AI · London, United Kingdom</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Jul 2020 – Jul 2021</p>
+          <p class="entry__date">Jul 2020 – Jul 2021</p>
           <div class="entry__main">
             <h3 class="entry__title">Software Engineer, part-time</h3>
             <p class="entry__meta">Junior Entreprise EPFL · Lausanne, Switzerland</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Sep 2019 – Feb 2021</p>
+          <p class="entry__date">Sep 2019 – Feb 2021</p>
           <div class="entry__main">
             <h3 class="entry__title">Research Assistant</h3>
             <p class="entry__meta">EPFL · Lausanne, Switzerland</p>
-            <p>Also a Graduate Teaching Assistant from February to July 2020.</p>
+            <p>I was also a graduate teaching assistant from February to July 2020.</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Mar 2019 – Sep 2019</p>
+          <p class="entry__date">Mar 2019 – Sep 2019</p>
           <div class="entry__main">
             <h3 class="entry__title">Software Engineer Intern</h3>
             <p class="entry__meta">ABB · Zürich, Switzerland</p>
-            <p>Full-stack development of a blockchain platform built on Hyperledger Fabric, using Go, Node.js and Angular, that automates the execution of smart contracts for smart grid management.</p>
+            <p>I worked across the stack on a blockchain platform built on Hyperledger Fabric (Go, Node.js, Angular) that runs smart contracts automatically for smart grid management.</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Sep 2017 – Apr 2018</p>
+          <p class="entry__date">Sep 2017 – Apr 2018</p>
           <div class="entry__main">
             <h3 class="entry__title">Undergraduate Research Assistant</h3>
             <p class="entry__meta">Institute of Neuroinformatics, University of Zürich and ETH Zürich</p>
-            <p>Built models in Python and C++ to implement and simulate sequence learning in neurons, for a project on a neuromorphic processing system and a robotic vehicle. Contributed to a Python library used by researchers across the institute.</p>
+            <p>I wrote Python and C++ models that simulate sequence learning in neurons, for a project on a neuromorphic processor and a robotic vehicle. I also contributed to a Python library used across the institute.</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Jul 2017 – Sep 2017</p>
+          <p class="entry__date">Jul 2017 – Sep 2017</p>
           <div class="entry__main">
             <h3 class="entry__title">Research Intern</h3>
             <p class="entry__meta">UCL · London, United Kingdom</p>
-            <p>Designed, tested and benchmarked TensorFlow deep learning models for image and video classification on a cloud platform.</p>
+            <p>I built and benchmarked TensorFlow models for image and video classification on a cloud platform.</p>
           </div>
         </li>
       </ol>
       <p class="note">Earlier roles, teaching and student leadership are on <a href="https://www.linkedin.com/in/zahra-farsijani/" rel="noopener">LinkedIn</a>.</p>
 
-      <h3 class="subhead mono">Education</h3>
+      <h3 class="subhead">Education</h3>
       <ol class="entries">
         <li class="entry">
-          <p class="mono entry__date">Sep 2018 – Feb 2021</p>
+          <p class="entry__date">Sep 2018 – Feb 2021</p>
           <div class="entry__main">
             <h4 class="entry__title">MSc, Electrical and Electronics Engineering</h4>
             <p class="entry__meta">EPFL (École polytechnique fédérale de Lausanne) · Information Systems and Data Science</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">2015 – 2018</p>
+          <p class="entry__date">2015 – 2018</p>
           <div class="entry__main">
             <h4 class="entry__title">BEng (Hons), Electronic and Electrical Engineering</h4>
             <p class="entry__meta">UCL (University College London)</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">2017 – 2018</p>
+          <p class="entry__date">2017 – 2018</p>
           <div class="entry__main">
             <h4 class="entry__title">Final year of bachelor’s programme, Electrical Engineering</h4>
             <p class="entry__meta">ETH Zürich</p>
@@ -229,27 +235,25 @@
   <section class="section container" id="work" aria-labelledby="work-title">
     <div class="section__head"><h2 id="work-title">Selected work</h2></div>
     <div class="section__body">
-      <div class="cards">
-        <article class="card">
-          <p class="mono card__year">2025</p>
-          <h3 class="card__title">NDA Review Copilot</h3>
-          <p>A retrieval-augmented GenAI prototype that reviews an uploaded NDA against a market-standard playbook. It flags deviations and risks clause by clause, returns a structured report with a summary, and offers a chat interface for follow-up questions. It includes prompt-injection detection and document classification safeguards, and logs every run.</p>
-          <p class="card__note">A demonstration, not legal advice.</p>
-          <ul class="tags mono" aria-label="Technologies">
-            <li>Python</li><li>Streamlit</li><li>Azure OpenAI</li><li>LangChain</li><li>FAISS</li>
-          </ul>
-          <p class="card__links"><a href="https://github.com/zahrafarsijani/nda_copilot_poc_public" rel="noopener">View on GitHub</a></p>
-        </article>
-        <article class="card">
-          <p class="mono card__year">2025</p>
-          <h3 class="card__title">Customer service AI with Virgin Media O2</h3>
-          <p>At Accenture I led the delivery of machine learning and data science use cases alongside the Virgin Media O2 data science team, using data and AI to improve customer service for millions of customers. The joint programme went on to win gold in three categories at the 2025 UKCX Awards.</p>
-          <ul class="tags mono" aria-label="Topics">
-            <li>Machine learning</li><li>Data science</li><li>Delivery leadership</li>
-          </ul>
-          <p class="card__links"><a href="https://www.linkedin.com/posts/zahra-farsijani_transforming-customer-experiences-with-digital-activity-7293379329508429825-uJS_" rel="noopener">Read the post on LinkedIn</a></p>
-        </article>
-      </div>
+      <ol class="entries">
+        <li class="entry">
+          <p class="entry__date">2025</p>
+          <div class="entry__main">
+            <h3 class="entry__title">NDA Review Copilot</h3>
+            <p>A prototype that does a first-pass review of an NDA. You upload the document and it checks each clause against a market-standard playbook, flags deviations and risks, and writes a structured report with a summary. You can then ask follow-up questions in a chat. It also screens uploads for prompt injection, classifies documents and logs every run.</p>
+            <p class="entry__aside">Built with Python, Streamlit, Azure OpenAI, LangChain and FAISS, using retrieval-augmented generation. It is a demonstration, not legal advice.</p>
+            <p><a href="https://github.com/zahrafarsijani/nda_copilot_poc_public" rel="noopener">Code on GitHub</a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="entry__date">2025</p>
+          <div class="entry__main">
+            <h3 class="entry__title">Customer service AI with Virgin Media O2</h3>
+            <p>At Accenture I led the delivery of machine learning projects with Virgin Media O2’s data science team, using data and AI to improve customer service for millions of customers. The programme won gold in three categories at the 2025 UKCX Awards.</p>
+            <p><a href="https://www.linkedin.com/posts/zahra-farsijani_transforming-customer-experiences-with-digital-activity-7293379329508429825-uJS_" rel="noopener">Post on LinkedIn</a></p>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -257,11 +261,11 @@
     <div class="section__head"><h2 id="research-title">Research</h2></div>
     <div class="section__body">
       <article class="pub">
-        <p class="mono pub__venue">ICASSP 2021 · IEEE International Conference on Acoustics, Speech and Signal Processing · Toronto, June 2021</p>
+        <p class="pub__venue">ICASSP 2021 · IEEE International Conference on Acoustics, Speech and Signal Processing · Toronto, June 2021</p>
         <h3 class="pub__title">FiGLearn: Filter and Graph Learning using Optimal Transport</h3>
         <p class="pub__authors">Matthias Minder, <strong>Zahra Farsijani</strong>, Dhruti Shah, Mireille El Gheche, Pascal Frossard</p>
-        <p class="pub__summary">Many datasets can be read as signals living on a graph nobody has written down. FiGLearn learns both that graph and the filter that generated the signals, by minimising the Wasserstein distance between the observed signals and the model. It outperformed existing graph-learning methods on synthetic data, and on a temperature anomaly dataset it could infer missing values from very little information.</p>
-        <p class="mono pub__links">
+        <p class="pub__summary">Many datasets are signals on a graph that nobody has written down. FiGLearn learns that graph and the filter that produced the signals together, by minimising the Wasserstein distance between the observed signals and the model. It beat existing graph-learning methods on synthetic data, and on a temperature anomaly dataset it could infer missing values from very little information.</p>
+        <p class="pub__links">
           <a href="https://arxiv.org/abs/2010.15457" rel="noopener">arXiv</a>
           <a href="https://ieeexplore.ieee.org/document/9413778" rel="noopener">IEEE Xplore</a>
           <a href="https://doi.org/10.1109/ICASSP39728.2021.9413778" rel="noopener">DOI</a>
@@ -275,49 +279,49 @@
     <div class="section__body">
       <ul class="entries">
         <li class="entry">
-          <p class="mono entry__date">Apr 2025</p>
+          <p class="entry__date">Apr 2025</p>
           <div class="entry__main">
             <p class="entry__text">Winner, Women in Data &amp; AI award, and named one of the Top 30 Women in Data &amp; AI</p>
             <p class="entry__meta">Accenture UKIA Women in Data &amp; AI Awards, FY25 · <a href="https://www.linkedin.com/posts/zahra-farsijani_acnwidaiawards-activity-7322493329873555456-CQYp" rel="noopener">Announcement on LinkedIn</a></p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">May 2021</p>
+          <p class="entry__date">May 2021</p>
           <div class="entry__main">
             <p class="entry__text">Winner, International Women in Monitor Challenge</p>
             <p class="entry__meta">Monitor Deloitte Switzerland · strategy consulting competition</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Jan 2018</p>
+          <p class="entry__date">Jan 2018</p>
           <div class="entry__main">
             <p class="entry__text">Swiss European Scholarship</p>
             <p class="entry__meta">Swiss State Secretariat for Education, Research and Innovation · awarded for academic excellence</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Jul 2017</p>
+          <p class="entry__date">Jul 2017</p>
           <div class="entry__main">
             <p class="entry__text">Undergraduate Research Scholarship</p>
             <p class="entry__meta">UCL Faculty of Engineering</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Mar 2017</p>
+          <p class="entry__date">Mar 2017</p>
           <div class="entry__main">
             <p class="entry__text">Provost’s Engineering Engagement Award</p>
             <p class="entry__meta">UCL · for engaging young audiences in STEM projects</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Dec 2015</p>
+          <p class="entry__date">Dec 2015</p>
           <div class="entry__main">
             <p class="entry__text">Ford Prize for Women in STEM Study</p>
             <p class="entry__meta">Ford</p>
           </div>
         </li>
         <li class="entry">
-          <p class="mono entry__date">Earlier</p>
+          <p class="entry__date">Earlier</p>
           <div class="entry__main">
             <p class="entry__text">First place, Khwarizmi national robotics competition, and runner-up at RoboCup</p>
             <p class="entry__meta">Junior Soccer Robots League</p>
@@ -328,25 +332,15 @@
   </section>
 
   <section class="section container" id="contact" aria-labelledby="contact-title">
-    <div class="section__head"><h2 id="contact-title">Get in touch</h2></div>
+    <div class="section__head"><h2 id="contact-title">Contact</h2></div>
     <div class="section__body">
-      <p class="contact__text">The best way to reach me is on LinkedIn.</p>
-      <div class="btn-row">
-        <a class="btn btn--primary" href="https://www.linkedin.com/in/zahra-farsijani/" rel="noopener">Message me on LinkedIn</a>
-        <a class="btn btn--secondary" href="https://github.com/zahrafarsijani" rel="noopener">GitHub</a>
-      </div>
+      <p class="contact__text">The best way to reach me is on <a href="https://www.linkedin.com/in/zahra-farsijani/" rel="noopener">LinkedIn</a>. My code is on <a href="https://github.com/zahrafarsijani" rel="noopener">GitHub</a>.</p>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="container footer__inner">
-    <p class="mono">&copy; 2026 Zahra Farsijani</p>
-    <p class="mono footer__links">
-      <a href="https://www.linkedin.com/in/zahra-farsijani/" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/zahrafarsijani" rel="noopener">GitHub</a>
-    </p>
-  </div>
+<footer class="site-footer container">
+  <p>&copy; 2026 Zahra Farsijani</p>
 </footer>
 
 <script src="assets/js/main.js" defer></script>
